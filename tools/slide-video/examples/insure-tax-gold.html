@@ -69,6 +69,7 @@ tr.sum td{border-bottom:none;font-weight:800;padding-top:30px}
   - data-w="51" ความยาวกราฟแท่ง % (data-ccue / data-from แบบเดียวกัน, data-wl = วินาทีที่ใช้ยืด)
   - data-bob="1" ลอยขึ้นลงเบาๆ (ใส่ที่รูป/ไอคอนข้างใน ไม่ใช่ตัว .r)
   - <img data-seq="dir/f_%04d.jpg" data-n="361" data-speed="0.5"> วิดีโอพื้นหลัง (แตกเป็นภาพด้วย ffmpeg -vf fps=30 dir/f_%04d.jpg) เล่นวนไปกลับ
+  - data-kb="1.15" ซูมช้าๆ จาก 1 ถึง 1.15 ตลอดคลิป (Ken Burns, ตั้ง transform-origin ใน CSS) / data-pulse="1.5" ความสว่างเต้นเป็นจังหวะ
   - data-spin="40" หมุนตลอด (องศา/วินาที)   |  data-cue + data-d = โผล่หลังคำนั้น d วินาที
   - data-at="26.2" บังคับเวลา (วินาที) ใช้เมื่อถอดเสียงไม่เจอคำนั้น ใช้ได้ทั้ง section และ .r
   - <section data-zoom="1.08"> ซูมเข้าช้าๆ ทั้งหน้า (ค่าเริ่ม 1.012)
@@ -232,6 +233,8 @@ function drawBg(t) {
 function render(t) {
   drawBg(t);
   document.querySelectorAll('[data-bob]').forEach((e, k) => e.style.transform = `translateY(${Math.sin(t * 2.2 + k * 1.7) * 12}px) rotate(${Math.sin(t * 1.6 + k) * 5}deg)`);
+  document.querySelectorAll('[data-kb]').forEach(e => e.style.transform = `scale(${1 + (+e.dataset.kb - 1) * cl(t / END)})`);
+  document.querySelectorAll('[data-pulse]').forEach(e => e.style.opacity = .55 + .45 * Math.sin(t * (+e.dataset.pulse || 1.5)));
   document.querySelectorAll('[data-spin]').forEach(e => e.style.transform = `rotate(${t * +e.dataset.spin}deg)`);
   const sh = ((t * 35) % 160) - 30;
   document.querySelectorAll('.gold').forEach(e => e.style.setProperty('--sh', sh + '%'));
