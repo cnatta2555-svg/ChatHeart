@@ -70,3 +70,21 @@ app/src/main/java/com/rovhighlight/app/
   service/   RecorderService (foreground service), FloatingButton
   ui/        MainActivity, ClipsActivity, PlayerActivity
 ```
+
+---
+
+# ผู้ช่วยกรอบจอ (แอปที่ 2 ใน repo นี้)
+
+แอป Android แยกจาก ROV Highlight (โฟลเดอร์ `assistant/`, ไฟล์ `Screen-Assistant-<เลข>.apk` ใน Release `latest-apk`)
+แตะปุ่มลอย ✦ แล้ว **Claude** จะดูหน้าจอตอนนั้น ขึ้นกรอบเรืองแสงรอบขอบจอ 4 ด้าน และเด้งแท็บคำตอบจากขอบขวา พิมพ์ถามต่อได้
+
+| ส่วน | รายละเอียด |
+|---|---|
+| หน้าแอป | สวิตช์เปิด/ปิด, สถานะสิทธิ์, ใส่ API key, เลือกรุ่น Claude, เลือกสีกรอบ, ปุ่มทดสอบการเชื่อมต่อ |
+| ปุ่มลอย ✦ | แตะ = จับภาพจอ + เปิดแท็บ (แตะอีกครั้ง = ปิดแท็บ), กดค้าง 1 วิ = ปิดแอป, ลากย้ายได้ |
+| แท็บ | พิมพ์คำถาม หรือกด ➤ เปล่า ๆ ให้ Claude ดูเอง · 📷 จับจอใหม่ · ↺ เริ่มคุยใหม่ · ✕ ปิด (ปิดแล้วเปิดใหม่ = เริ่มบทสนทนาใหม่) |
+| กรอบ | ไม่รับการแตะ ใช้แอปข้างใต้ได้ตามปกติ กะพริบระหว่างรอคำตอบ |
+| AI | Claude API ผ่าน SDK ทางการ (`com.anthropic:anthropic-java`) รุ่น Opus 5.6 / Sonnet 5.6 / Haiku 5.5 |
+
+ต้องมี **Claude API key ของตัวเอง** จาก platform.claude.com (คิดเงินตามการใช้ แยกจาก Claude Pro/Max) — key เก็บเข้ารหัสด้วย Android Keystore ในเครื่อง ไม่อยู่ในโค้ด
+ทุกครั้งที่แตะ ✦ ภาพทั้งหน้าจอ (ย่อเหลือด้านยาว 1280px) ถูกส่งไปที่ Anthropic

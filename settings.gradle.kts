@@ -14,3 +14,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "ROVHighlight"
 include(":app")
+include(":assistant")

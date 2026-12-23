@@ -49,11 +49,18 @@ jobs:
         run: |
           mkdir -p out
           cp app/build/outputs/apk/release/app-release.apk "out/ROV-Highlight-${{ github.run_number }}.apk"
+          cp assistant/build/outputs/apk/release/assistant-release.apk "out/Screen-Assistant-${{ github.run_number }}.apk"
+          ls -la out
 
       - uses: actions/upload-artifact@v4
         with:
           name: ROV-Highlight-apk
-          path: out/*.apk
+          path: out/ROV-Highlight-*.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Screen-Assistant-apk
+          path: out/Screen-Assistant-*.apk
 
       - name: Publish download (GitHub Release "latest-apk")
         env:
@@ -63,5 +70,5 @@ jobs:
           gh release create latest-apk out/*.apk \
             --prerelease \
             --target "$GITHUB_SHA" \
-            --title "ROV Highlight (build ${{ github.run_number }})" \
-            --notes "APK ล่าสุดจาก branch ${{ github.ref_name }} — ดาวน์โหลดไฟล์ .apk ด้านล่างไปติดตั้งในมือถือ"
+            --title "APK build ${{ github.run_number }}" \
+            --notes "APK ล่าสุดจาก branch ${{ github.ref_name }} — ROV-Highlight-*.apk = แอป ROV Highlight, Screen-Assistant-*.apk = แอปผู้ช่วยกรอบจอ (Claude) ดาวน์โหลดไฟล์ .apk ด้านล่างไปติดตั้งในมือถือ"
