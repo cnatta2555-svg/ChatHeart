@@ -54,7 +54,7 @@
   for (let k = 0; k < 26; k++) {
     const t0 = 0.4 + k * 0.62 + R() * 0.3;
     const parts = [...Array(110)].map(() => ({ a: R() * 6.283, v: 420 + R() * 380, s: 2.5 + R() * 3.5 }));
-    bursts.push({ t0, x: 140 + R() * 800, y: 220 + R() * 760, hue: R() < .5 ? '255,214,128' : '255,186,110', parts });
+    bursts.push({ t0, x: 140 + R() * 800, y: 220 + R() * 760, hue: R() < .5 ? '255,248,220' : '255,226,150', parts });
   }
   window.onFrame = t => {
     c.clearRect(0, 0, 1080, 1920);
