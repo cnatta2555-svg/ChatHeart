@@ -1,0 +1,10 @@
+/* "พลุทอง": พื้นช็อกโกแลตยามค่ำ พลุทองแตกเป็นจังหวะ ตัวเลขปีใหญ่เรืองทอง (คลิปอวยพรปีใหม่) */
+:root{--bg:#0E0704;--cream:#FFF3DC;--muted:#E8D2AC;--gold:#F2C46A;--gold2:#FFE3A0;--goldd:#B8862E;--copper:#FFB07A;--bgA:#2A160A;--bgB:#140A05;--bgC:#070302;--glow:#F2C46A22;--dust:255,227,160}
+.ring{display:none}
+#fw{position:absolute;inset:0;mix-blend-mode:screen}
+.year{font-size:300px;font-weight:800;line-height:1;text-align:center;letter-spacing:-4px;background:linear-gradient(180deg,#FFF6D6,#F2C46A 45%,#9A6A1A);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 40px #F2C46A88)}
+.wish{font-size:84px;font-weight:800;line-height:1.3;text-align:center;text-shadow:0 4px 24px #000c}
+.en{font-size:44px;letter-spacing:12px;font-weight:600;text-align:center;color:#E8D2AC}
+.line{height:3px;width:520px;margin:34px auto;background:linear-gradient(90deg,transparent,#F2C46A,transparent)}
+.gold{background:none;-webkit-text-fill-color:#FFD27A;color:#FFD27A;filter:drop-shadow(0 0 16px #F2C46A99)}
+.brandbig{font-size:70px;font-weight:800;letter-spacing:10px;text-align:center;color:#FFE3A0;filter:drop-shadow(0 0 20px #F2C46A88)}
