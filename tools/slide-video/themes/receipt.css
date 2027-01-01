@@ -1,0 +1,17 @@
+/* "ใบเสร็จ": พื้นเอสเปรสโซ แถบกระดาษใบเสร็จครีมขอบหยัก ตัวเลขแบบเครื่องพิมพ์ ตราประทับทอง (ออมทรัพย์ ตอน 4) */
+:root{--bg:#160D07;--cream:#FFF1DC;--muted:#D9C2A0;--gold:#E8B85A;--gold2:#FFDD8E;--goldd:#A8782A;--copper:#FF8A6A;--bgA:#3A2414;--bgB:#22150B;--bgC:#0E0804;--glow:#E8B85A1A;--dust:255,221,142}
+.ring{border-color:#E8B85A14}
+.rcpt{position:relative;width:760px;margin:20px auto 0;background:#FFFBF2;color:#3A2410;padding:46px 50px 60px;box-shadow:0 30px 60px #000b;font-variant-numeric:tabular-nums}
+.rcpt::after{content:"";position:absolute;left:0;right:0;bottom:-22px;height:22px;background:linear-gradient(-45deg,transparent 11px,#FFFBF2 0) 0 0/22px 22px repeat-x,linear-gradient(45deg,transparent 11px,#FFFBF2 0) 0 0/22px 22px repeat-x}
+.rcpt .h{text-align:center;font-size:34px;font-weight:800;letter-spacing:6px;color:#8A5A1A;border-bottom:3px dashed #D9C2A0;padding-bottom:18px;margin-bottom:22px}
+.rcpt .l{display:flex;justify-content:space-between;font-size:40px;font-weight:600;margin:14px 0}
+.rcpt .t{border-top:3px dashed #D9C2A0;margin-top:20px;padding-top:20px;display:flex;justify-content:space-between;align-items:baseline}
+.rcpt .t b{font-size:84px;color:#8A5A1A}
+.seal{display:inline-flex;align-items:center;justify-content:center;width:240px;height:240px;border-radius:50%;border:8px double #C9922E;color:#C9922E;font-size:44px;font-weight:800;text-align:center;line-height:1.2;transform:rotate(-12deg);background:#C9922E14}
+.q{font-size:76px;font-weight:800;line-height:1.3;text-align:center;text-shadow:0 4px 20px #000a}
+.card{background:#2A1A0EE6;border:2px solid #E8B85A77;border-radius:24px}
+.li .k{font-size:44px;line-height:1.4}
+.mk{background:linear-gradient(135deg,#FFDD8E,#A8782A);color:#160D07}
+.three{display:flex;gap:18px;justify-content:center;margin-top:40px}
+.three div{flex:1;background:#FFFBF2;color:#3A2410;border-radius:24px;padding:30px 12px;text-align:center;font-size:40px;font-weight:800;box-shadow:0 14px 30px #0009}
+.three img{width:110px;height:110px;display:block;margin:0 auto 14px}
