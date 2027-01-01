@@ -1,0 +1,25 @@
+/* "ปฏิทินเป้าหมาย": พื้นโต๊ะไม้น้ำตาลอุ่น ปฏิทินกระดาษครีมห่วงทอง ตัวหนังสือครีม/น้ำตาลเข้ม (ออมทรัพย์ ตอน 1) */
+:root{--bg:#2A160A;--cream:#FFF4E2;--muted:#E8CFA8;--gold:#F2C46A;--gold2:#FFE3A0;--goldd:#B8862E;--copper:#FF9A6A;--bgA:#8A5A30;--bgB:#5E3A1C;--bgC:#34200E;--glow:#FFD9A033;--dust:255,227,160}
+.ring{display:none}
+.wood{position:absolute;inset:0;pointer-events:none;opacity:.22;background:repeating-linear-gradient(92deg,#00000000 0 38px,#00000030 38px 41px,#00000000 41px 90px,#ffffff14 90px 92px)}
+.cal{position:relative;width:560px;margin:0 auto;background:#FFF8EA;border-radius:26px;box-shadow:0 28px 60px #0009;color:#3A2410;overflow:hidden}
+.cal .hd{background:linear-gradient(135deg,#8A5A1E,#5A3A14);color:#FFE3A0;font-size:64px;font-weight:800;text-align:center;padding:40px 0 30px}
+.cal .bd{padding:30px 40px 40px;text-align:center}
+.cal .goal{font-size:46px;font-weight:700}
+.cal .x{font-size:110px;font-weight:800;color:#C0392B;line-height:1}
+.rings{position:absolute;top:-22px;left:0;right:0;display:flex;justify-content:space-around;z-index:2}
+.rings i{width:26px;height:56px;border-radius:13px;background:linear-gradient(90deg,#8A6A2A,#F6D88A,#8A6A2A);box-shadow:0 4px 8px #0006}
+.stack{position:relative;height:620px;margin-top:40px}
+.stack .cal{position:absolute;left:50%;margin-left:-280px;top:30px}
+.q{font-size:78px;font-weight:800;line-height:1.3;text-align:center;text-shadow:0 4px 20px #0009}
+.card{background:#FFF8EAF2;color:#3A2410;border:none;border-radius:26px;box-shadow:0 18px 44px #0008}
+.card .k{color:#3A2410}
+.card .gold{background:none;-webkit-text-fill-color:#9A5A12;color:#9A5A12}
+.fx2{font-size:58px;font-weight:800;text-align:center;line-height:1.5}
+.strike{position:relative;display:inline-block;opacity:.75}
+.strike::after{content:"";position:absolute;left:-10px;right:-10px;top:52%;height:8px;background:#C0392B;border-radius:4px;transform:rotate(-4deg)}
+.months{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.months div{height:120px;border-radius:22px;background:#FFF8EA;color:#3A2410;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:30px;font-weight:700;box-shadow:0 10px 24px #0007}
+.months b{font-size:46px;color:#2F8A4A;line-height:1.1}
+.gold{background:none;-webkit-text-fill-color:#FFD27A;color:#FFD27A}
+p.lead{text-shadow:0 3px 14px #0009}
