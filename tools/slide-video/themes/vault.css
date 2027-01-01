@@ -1,0 +1,18 @@
+/* "ตู้เซฟทองเหลือง": พื้นบรอนซ์เข้มโลหะขัดเงา หมุดทองรอบกรอบ ตัวเลขยอดเงินแบบจอธนาคาร (ออมทรัพย์ ตอน 2) */
+:root{--bg:#1C120A;--cream:#FFF1DA;--muted:#DCC49C;--gold:#E8B85A;--gold2:#FFDD8E;--goldd:#A8782A;--copper:#FF8A6A;--bgA:#5A4228;--bgB:#34240F;--bgC:#160E06;--glow:#E8B85A22;--dust:255,221,142}
+.ring{border:3px solid #E8B85A22}
+.plate{position:absolute;inset:34px;border-radius:30px;border:4px solid #A8782A;box-shadow:inset 0 0 0 10px #2A1C0E,inset 0 0 0 12px #E8B85A55;pointer-events:none}
+.rivet{position:absolute;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFE8A8,#8A5A1A);box-shadow:0 2px 4px #000a}
+.card{background:linear-gradient(180deg,#3A2814F2,#24180CF2);border:2px solid #A8782A;border-radius:22px;box-shadow:inset 0 1px 0 #ffffff1a,0 16px 36px #000a}
+.screen{background:#0E0A06;border:3px solid #A8782A;border-radius:22px;padding:30px;text-align:center;box-shadow:inset 0 0 40px #E8B85A22}
+.screen .lbl{font-size:34px;color:#DCC49C;font-weight:600}
+.screen .amt{font-size:120px;font-weight:800;color:#FFDD8E;line-height:1.1;font-variant-numeric:tabular-nums}
+.wd{display:inline-block;font-size:40px;font-weight:800;color:#FF8A6A;margin:6px 18px}
+.q{font-size:80px;font-weight:800;line-height:1.3;text-align:center;text-shadow:0 4px 20px #000a}
+.eq{font-size:96px;font-weight:800;text-align:center;line-height:1.2}
+.bars2{margin-top:30px}
+.bars2 .lab{display:flex;justify-content:space-between;font-size:40px;font-weight:700;margin:20px 0 10px}
+.bars2 .track{height:60px;border-radius:30px;background:#ffffff18;overflow:hidden}
+.bars2 .fill{height:100%;border-radius:30px;width:0}
+.li .k{font-size:46px;line-height:1.4}
+.mk{background:linear-gradient(135deg,#FFDD8E,#A8782A);color:#1C120A}
