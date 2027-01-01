@@ -1,0 +1,81 @@
+</head><body>
+<canvas id="bg" width="1080" height="1920"></canvas>
+<div class="ring" id="ring1"></div><div class="ring" id="ring2"></div>
+<canvas id="fw" width="1080" height="1920"></canvas>
+<canvas id="fx" width="1080" height="1920"></canvas>
+
+<section class="slide">
+  <div class="top"><div class="brand gold">INSUREINGAME</div><div class="pg">Happy New Year</div></div>
+  <div class="prog"></div>
+  <div class="body">
+    <div class="wish r" data-d=".3">สวัสดีปีใหม่</div>
+    <div class="year r" data-d=".9" data-pop="1">2570</div>
+    <div class="en r" data-d="1.8">HAPPY NEW YEAR 2027</div>
+  </div>
+</section>
+
+<section class="slide" data-at="4.6">
+  <div class="top"><div class="brand gold">INSUREINGAME</div><div class="pg">Happy New Year</div></div>
+  <div class="prog"></div>
+  <div class="body">
+    <div class="wish r" data-d=".2">ขอให้ปีนี้</div>
+    <div class="line r" data-d=".5"></div>
+    <div class="wish r" data-d=".8"><span class="gold">สุขภาพแข็งแรง</span></div>
+  </div>
+</section>
+
+<section class="slide" data-at="8.6">
+  <div class="top"><div class="brand gold">INSUREINGAME</div><div class="pg">Happy New Year</div></div>
+  <div class="prog"></div>
+  <div class="body">
+    <div class="wish r" data-d=".2"><span class="gold">การเงินมั่นคง</span></div>
+    <div class="line r" data-d=".6"></div>
+    <div class="wish r" data-d="1"><span class="gold">ครอบครัวอบอุ่น</span></div>
+  </div>
+</section>
+
+<section class="slide" data-at="12.6">
+  <div class="top"><div class="brand gold">INSUREINGAME</div><div class="pg">Happy New Year</div></div>
+  <div class="prog"></div>
+  <div class="body">
+    <div class="wish r" data-d=".2" style="font-size:70px">ขอให้ปี 2570</div>
+    <div class="wish r" data-d=".8" style="font-size:70px;margin-top:10px">ราบรื่น <span class="gold">สมหวังทุกเรื่อง</span></div>
+    <div class="wish r" data-d="1.4" style="font-size:70px;margin-top:10px">และได้<span class="gold">ใช้ชีวิตตามใจ</span>ค่ะ</div>
+    <div class="line r" data-d="2"></div>
+    <div class="brandbig r" data-d="2.4" data-pop="1">INSUREINGAME</div>
+  </div>
+</section>
+
+<script>
+// พลุทอง: กำหนดตายตัวจากเวลา (เรนเดอร์ซ้ำได้ภาพเดิม)
+(function(){
+  const c = document.getElementById('fw').getContext('2d');
+  let sd = 21; const R = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+  const bursts = [];
+  for (let k = 0; k < 26; k++) {
+    const t0 = 0.4 + k * 0.62 + R() * 0.3;
+    const parts = [...Array(110)].map(() => ({ a: R() * 6.283, v: 420 + R() * 380, s: 2.5 + R() * 3.5 }));
+    bursts.push({ t0, x: 140 + R() * 800, y: 220 + R() * 760, hue: R() < .5 ? '255,248,220' : '255,226,150', parts });
+  }
+  window.onFrame = t => {
+    c.clearRect(0, 0, 1080, 1920);
+    for (const b of bursts) {
+      const rise = .55, dt = t - b.t0;
+      if (dt < 0 || dt > rise + 2.4) continue;
+      if (dt < rise) { // จรวดพุ่งขึ้น
+        const k = dt / rise, y = 1920 - (1920 - b.y) * (1 - Math.pow(1 - k, 2));
+        c.fillStyle = `rgba(${b.hue},.9)`; c.beginPath(); c.arc(b.x, y, 4, 0, 6.3); c.fill();
+        continue;
+      }
+      const e = dt - rise, fade = Math.max(0, 1 - e / 2.4);
+      for (const p of b.parts) {
+        const d = p.v * (1 - Math.exp(-e * 2.2)) / 2.2 * 2, x = b.x + Math.cos(p.a) * d, y = b.y + Math.sin(p.a) * d + 60 * e * e;
+        const g = c.createRadialGradient(x, y, 0, x, y, p.s * 3);
+        g.addColorStop(0, `rgba(${b.hue},${fade})`); g.addColorStop(1, `rgba(${b.hue},0)`);
+        c.fillStyle = g; c.beginPath(); c.arc(x, y, p.s * 3, 0, 6.3); c.fill();
+      }
+      if (e < .3) { const fl = c.createRadialGradient(b.x, b.y, 0, b.x, b.y, 160); fl.addColorStop(0, `rgba(255,236,190,${(1 - e / .3) * .55})`); fl.addColorStop(1, 'rgba(255,236,190,0)'); c.fillStyle = fl; c.beginPath(); c.arc(b.x, b.y, 160, 0, 6.3); c.fill(); }
+    }
+  };
+})();
+</script>

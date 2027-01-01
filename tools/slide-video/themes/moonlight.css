@@ -1,0 +1,13 @@
+/* "แสงจันทร์": ภาพกลางคืนจริง เกรดน้ำตาลอมทอง ซูมเข้าหาพระจันทร์ช้าๆ แสงจันทร์เต้น ตัวหนังสือทองเรือง (คลิปเดือนสุดท้ายของปี) */
+:root{--bg:#120A05;--cream:#FFF3DC;--muted:#E8D2AC;--gold:#F2C46A;--gold2:#FFE3A0;--goldd:#B8862E;--copper:#FFB07A;--bgA:#000;--bgB:#000;--bgC:#000;--glow:#0000;--dust:255,227,160}
+#bg{display:none}.ring{display:none}
+.still{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover;transform-origin:51% 54%;filter:sepia(.5) saturate(1.2) brightness(.95) contrast(1.05)}
+.moonglow{position:absolute;left:551px;top:1037px;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;background:radial-gradient(circle,#FFE3A0AA 0%,#F2C46A44 30%,transparent 65%);pointer-events:none;mix-blend-mode:screen}
+.grade{position:absolute;inset:0;background:linear-gradient(180deg,#120A0599 0%,#00000000 25%,#00000000 55%,#120A05E6 100%)}
+.body{justify-content:flex-end !important;padding-bottom:300px !important}
+.gold{background:none;-webkit-text-fill-color:#FFD27A;color:#FFD27A;filter:drop-shadow(0 0 14px #F2C46A88)}
+.quote{font-size:80px;font-weight:700;line-height:1.35;text-align:center;text-shadow:0 4px 24px #000e}
+.card{background:#120A05B3;border:1px solid #F2C46A88;border-radius:30px;backdrop-filter:blur(6px)}
+.li .k{font-size:46px;line-height:1.35}.li .s{font-size:34px;color:var(--muted);margin-top:6px}
+.mk{background:linear-gradient(135deg,#FFE3A0,#B8862E);color:#120A05}
+p.lead{text-shadow:0 3px 14px #000e}

@@ -1,0 +1,17 @@
+/* "หมึกจีนทอง": พื้นหมึกน้ำตาลดำ ตัวจีนพู่กันสีทองจาง ป้าย A/B/C ทอง ซับไตเติลล่าง (EP.4 ดาวการเงิน) */
+@import url("file:///home/user/ChatHeart/tools/slide-video/fonts/notoserif.css");
+:root{--bg:#120B06;--cream:#FFF1D8;--muted:#D9BE90;--gold:#E2B65A;--gold2:#F6D88A;--goldd:#9A6A22;--copper:#E8784A;--bgA:#2A1A0E;--bgB:#160E08;--bgC:#080503;--glow:#E2B65A1A;--dust:226,182,90}
+.ring{border-color:#E2B65A18}
+.han{font-family:'Noto Serif TC',serif;font-weight:900;color:#E2B65A}
+.wm{position:absolute;left:0;right:0;top:360px;text-align:center;font-size:520px;line-height:1;opacity:.09;pointer-events:none}
+.series{display:inline-block;font-size:30px;font-weight:700;color:#FFF1D8;background:#7A2A16;padding:8px 22px;border-radius:6px}
+.badge{display:inline-flex;align-items:center;justify-content:center;width:170px;height:170px;border-radius:30px;font-size:110px;font-weight:800;color:#120B06;background:linear-gradient(135deg,#F6D88A,#B8862E);box-shadow:0 0 50px #E2B65A55}
+.q{font-size:78px;font-weight:800;line-height:1.3;text-align:center}
+.card{background:#1E140CE6;border:1px solid #E2B65A77;border-radius:24px}
+.pro,.leak{font-size:46px;line-height:1.45}
+.pro b{color:#7FD39A}.leak b{color:#E8784A}
+.sub{position:absolute;left:70px;right:70px;bottom:250px;text-align:center;font-size:44px;font-weight:700;color:#FFF1D8;background:#000000A0;padding:16px 24px;border-radius:16px}
+.sub .han{font-size:50px;margin-left:10px}
+.abc{display:flex;gap:28px;justify-content:center;margin-top:50px}
+.abc .badge{width:150px;height:150px;font-size:96px}
+.body{padding-bottom:260px !important}
